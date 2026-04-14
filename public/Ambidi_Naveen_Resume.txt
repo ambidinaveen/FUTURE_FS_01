@@ -1,0 +1,39 @@
+AMBIDI NAVEEN
+Aspiring Software Developer | AI and Web Enthusiast
+
+Phone: +91 00000 00000
+Email: your-email@example.com
+LinkedIn: https://www.linkedin.com/in/your-linkedin-id
+GitHub: https://github.com/your-github-id
+
+EDUCATION
+- B.Tech in Information Technology (2023-2027)
+  TKR College of Engineering and Technology
+  CGPA: 7.53
+- Intermediate (MPC): 64.7%
+- SSC: 83%
+
+SKILLS
+- Programming: Java, JavaScript, SQL
+- Web: React.js, Node.js
+- Databases: MongoDB, MySQL
+- Concepts: Artificial Intelligence, Machine Learning
+- Soft Skills: Leadership, Communication, Problem-solving
+
+PROJECTS
+1) Edumanage Pro
+- Student attendance system using QR codes, geolocation, and face recognition
+- Technologies: MERN Stack, Geolocation API, Face Recognition
+
+2) EchoVerse
+- Web app that converts text into audiobooks using AI
+- Technologies: React.js, Node.js, IBM Granite, Hugging Face APIs
+
+INTERNSHIP EXPERIENCE
+- Web Development Intern (MERN Stack)
+- Built full-stack applications using MongoDB, Express.js, React.js, and Node.js
+
+CERTIFICATIONS
+- Generative AI - IBM SkillsBuild
+- Artificial Intelligence - Accenture
+- AI for Business - HP LIFE
